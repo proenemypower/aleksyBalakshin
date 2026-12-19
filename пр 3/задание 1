@@ -1,4 +1,3 @@
-# 1. Создание переменных и присвоение им значений
 a = 42
 b = 3.14159
 c = "Hello, Python!"
@@ -9,13 +8,12 @@ g = {"name": "Alice", "age": 30}
 h = {7, 8, 9}
 i = None
 
-# 2. Вывод типа каждой переменной на экран с помощью функции type()
-print(f"Переменная a: {type(a)}")
-print(f"Переменная b: {type(b)}")
-print(f"Переменная c: {type(c)}")
-print(f"Переменная d: {type(d)}")
-print(f"Переменная e: {type(e)}")
-print(f"Переменная f: {type(f)}")
-print(f"Переменная g: {type(g)}")
-print(f"Переменная h: {type(h)}")
-print(f"Переменная i: {type(i)}")
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
+print(type(e))
+print(type(f))
+print(type(g))
+print(type(h))
+print(type(i))
